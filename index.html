@@ -1,0 +1,2890 @@
+<!-- Bakes Behind - Premium Bakery & Cafe Website - Fully Implemented -->
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bakes Behind | Artisanal Patisserie & Café Bandra</title>
+
+    <!-- SEO Meta Tags -->
+    <meta
+      name="description"
+      content="Indulge in premium, handcrafted celebration cakes, sourdough bread, French pastries, and specialty coffees at Bakes Behind. The ultimate luxury patisserie experience in Mumbai."
+    />
+    <meta
+      name="keywords"
+      content="bakery, cafe, premium cakes, artisan bread, custom cakes, wedding cakes, croissants, specialty coffee, patisserie Mumbai, Bandra cafe"
+    />
+    <meta name="author" content="Bakes Behind" />
+
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bakesbehind.com/" />
+    <meta
+      property="og:title"
+      content="Bakes Behind | Artisanal Patisserie & Café Bandra"
+    />
+    <meta
+      property="og:description"
+      content="Indulge in premium, handcrafted celebration cakes, sourdough bread, French pastries, and specialty coffees at Bakes Behind."
+    />
+    <meta property="og:image" content="assets/images/hero-bg.png" />
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image" />
+    <meta property="twitter:url" content="https://bakesbehind.com/" />
+    <meta
+      property="twitter:title"
+      content="Bakes Behind | Artisanal Patisserie & Café Bandra"
+    />
+    <meta
+      property="twitter:description"
+      content="Indulge in premium, handcrafted celebration cakes, sourdough bread, French pastries, and specialty coffees at Bakes Behind."
+    />
+    <meta property="twitter:image" content="assets/images/hero-bg.png" />
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="assets/images/cake.png" />
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Style Link -->
+    <link rel="stylesheet" href="style.css" />
+
+    <!-- Lucide Icons CDN -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <!-- JSON-LD LocalBusiness Schema for SEO -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Bakery",
+        "name": "Bakes Behind",
+        "image": "assets/images/hero-bg.png",
+        "@id": "https://bakesbehind.com/#bakery",
+        "url": "https://bakesbehind.com",
+        "telephone": "+919876543210",
+        "priceRange": "$$",
+        "address": {
+          "@type": "PostalAddress",
+          "streetAddress": "7th Avenue, Carter Road, Bandra West",
+          "addressLocality": "Mumbai",
+          "postalCode": "400050",
+          "addressCountry": "IN"
+        },
+        "geo": {
+          "@type": "GeoCoordinates",
+          "latitude": 19.06,
+          "longitude": 72.836
+        },
+        "openingHoursSpecification": {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": [
+            "Monday",
+            "Tuesday",
+            "Wednesday",
+            "Thursday",
+            "Friday",
+            "Saturday",
+            "Sunday"
+          ],
+          "opens": "08:00",
+          "closes": "22:00"
+        },
+        "sameAs": [
+          "https://www.facebook.com/bakesbehind",
+          "https://www.instagram.com/bakesbehind"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <!-- Loading Animation Overlay -->
+    <div id="loading-overlay" class="loading-overlay">
+      <div class="loader-content">
+        <div class="loader-emblem">BB</div>
+        <div class="loader-ring"></div>
+        <p class="loader-text">Crafting Sweet Memories...</p>
+      </div>
+    </div>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scroll-progress"></div>
+
+    <!-- Sticky Navbar (Section 1) -->
+    <header class="navbar-header" id="navbar-header">
+      <div class="container navbar-container">
+        <a href="#home" class="nav-logo" aria-label="Bakes Behind Home">
+          <span class="logo-gold">B</span>akes
+          <span class="logo-gold">B</span>ehind
+        </a>
+
+        <!-- Desktop Navigation Menu -->
+        <nav class="desktop-nav" aria-label="Main Navigation">
+          <ul class="nav-list">
+            <li><a href="#home" class="nav-link active">Home</a></li>
+            <li><a href="#about" class="nav-link">About</a></li>
+            <li><a href="#menu" class="nav-link">Menu</a></li>
+            <li>
+              <a href="#booking-section" class="nav-link">Order Custom</a>
+            </li>
+            <li><a href="#gallery" class="nav-link">Gallery</a></li>
+            <li><a href="#reviews" class="nav-link">Reviews</a></li>
+            <li><a href="#contact" class="nav-link">Contact</a></li>
+          </ul>
+        </nav>
+
+        <!-- CTA Button & Mobile Menu Toggle -->
+        <div class="nav-actions">
+          <a href="#booking-section" class="btn btn-primary btn-nav ripple"
+            >Order Now</a
+          >
+          <button
+            class="mobile-toggle"
+            id="mobile-toggle"
+            aria-label="Toggle Navigation Menu"
+            aria-expanded="false"
+          >
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Mobile Dropdown Navigation Menu -->
+    <div class="mobile-menu" id="mobile-menu">
+      <nav aria-label="Mobile Navigation">
+        <ul class="mobile-nav-list">
+          <li><a href="#home" class="mobile-link">Home</a></li>
+          <li><a href="#about" class="mobile-link">About Us</a></li>
+          <li><a href="#menu" class="mobile-link">Our Menu</a></li>
+          <li>
+            <a href="#booking-section" class="mobile-link">Custom Designer</a>
+          </li>
+          <li><a href="#gallery" class="mobile-link">Gallery</a></li>
+          <li><a href="#reviews" class="mobile-link">Testimonials</a></li>
+          <li><a href="#contact" class="mobile-link">Contact</a></li>
+          <li>
+            <a href="#booking-section" class="mobile-link mobile-btn-link"
+              >Order & Booking</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </div>
+
+    <main>
+      <!-- Section 1: Hero -->
+      <section
+        id="home"
+        class="hero-section"
+        style="
+          background-image:
+            linear-gradient(rgba(44, 30, 23, 0.35), rgba(44, 30, 23, 0.75)),
+            url(&quot;assets/images/hero-bg.png&quot;);
+        "
+      >
+        <div class="container hero-container">
+          <div class="hero-content">
+            <div class="hero-badge reveal">
+              <i data-lucide="sparkles" class="icon-gold"></i> Artisanal
+              Perfection Everyday
+            </div>
+            <h1 class="hero-title reveal">
+              Where Passion <br />Meets <span class="text-gold">Artistry</span>
+            </h1>
+            <p class="hero-description reveal">
+              Experience the fine art of gourmet pastry, slow-fermented
+              sourdoughs, and European-style coffees. Handcrafted daily with
+              organic ingredients, love, and a dash of secret luxury.
+            </p>
+            <div class="hero-actions reveal">
+              <a href="#booking-section" class="btn btn-primary btn-lg ripple"
+                >Order Custom Cake</a
+              >
+              <a
+                href="#menu"
+                class="btn btn-outline btn-lg ripple"
+                style="
+                  border-color: var(--color-white);
+                  color: var(--color-white);
+                "
+                >Explore Menu</a
+              >
+            </div>
+          </div>
+
+          <!-- Floating Stats Cards -->
+          <div class="hero-stats reveal">
+            <div class="stat-card glass-panel">
+              <div class="stat-icon-wrapper">
+                <i data-lucide="award"></i>
+              </div>
+              <div class="stat-info">
+                <span class="stat-number" data-target="15">0</span
+                ><span class="stat-plus">+</span>
+                <span class="stat-label">Years of Craft</span>
+              </div>
+            </div>
+            <div class="stat-card glass-panel">
+              <div class="stat-icon-wrapper">
+                <i data-lucide="wheat"></i>
+              </div>
+              <div class="stat-info">
+                <span class="stat-number" data-target="100">0</span
+                ><span class="stat-plus">%</span>
+                <span class="stat-label">Organic Flour</span>
+              </div>
+            </div>
+            <div class="stat-card glass-panel">
+              <div class="stat-icon-wrapper">
+                <i data-lucide="cookie"></i>
+              </div>
+              <div class="stat-info">
+                <span class="stat-number" data-target="50">0</span
+                ><span class="stat-plus">+</span>
+                <span class="stat-label">Daily Delicacies</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Wave Separator -->
+        <div class="wave-divider">
+          <svg
+            data-name="Layer 1"
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 1200 120"
+            preserveAspectRatio="none"
+          >
+            <path
+              d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V120H0V27.35C25.32,48,74.52,68.49,115.69,76.57c66.7,13.07,137.89,6.54,205.7-20.13Z"
+              class="shape-fill"
+            ></path>
+          </svg>
+        </div>
+      </section>
+
+      <!-- Section 2: About Us -->
+      <section id="about" class="about-section">
+        <div class="container">
+          <div class="grid-2 align-center">
+            <div class="about-images-wrapper reveal">
+              <div class="about-glass-backdrop"></div>
+              <div class="about-img-main-border">
+                <img
+                  src="assets/images/about-us.png"
+                  alt="Baker decorating gourmet cake"
+                  class="about-img-main"
+                  loading="lazy"
+                />
+              </div>
+              <div class="about-floating-card glass-panel">
+                <i data-lucide="clock" class="icon-gold"></i>
+                <div>
+                  <h4>Freshly Baked</h4>
+                  <p>Hot out of the oven by 6:00 AM</p>
+                </div>
+              </div>
+            </div>
+
+            <div class="about-text reveal">
+              <span class="section-subtitle">Our Heritage</span>
+              <h2 class="section-title">Behind the Golden Crust</h2>
+              <p class="about-paragraph">
+                At **Bakes Behind**, we believe that baking is a sacred
+                connection between heritage ingredients and modern culinary
+                expression. Our journey started in a tiny kitchen, driven by an
+                obsession to bake the perfect sourdough crust and design
+                breathtaking celebration cakes.
+              </p>
+              <p class="about-paragraph">
+                Every morning, our master bakers select stone-ground flours,
+                fresh local dairy, and organic fruits to craft pastries that
+                transcend the ordinary. We do not compromise, we do not cut
+                corners, and we pour our souls into every fold of the pastry.
+              </p>
+
+              <!-- Animated Counters -->
+              <div class="counters-grid">
+                <div class="counter-item">
+                  <h3 class="counter-number">
+                    <span class="count-value" data-target="15000">0</span>+
+                  </h3>
+                  <p class="counter-label">Happy Clients</p>
+                </div>
+                <div class="counter-item">
+                  <h3 class="counter-number">
+                    <span class="count-value" data-target="8500">0</span>+
+                  </h3>
+                  <p class="counter-label">Cakes Designed</p>
+                </div>
+                <div class="counter-item">
+                  <h3 class="counter-number">
+                    <span class="count-value" data-target="42">0</span>
+                  </h3>
+                  <p class="counter-label">Unique Recipes</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 3: Our Story -->
+      <section
+        id="story"
+        class="story-section"
+        style="background-color: var(--color-beige-light)"
+      >
+        <div class="container grid-2 align-center">
+          <div class="story-text reveal">
+            <span class="section-subtitle">Our Journey</span>
+            <h2 class="section-title">The Evolution of Bakes Behind</h2>
+            <p class="about-paragraph">
+              Established in 2011 on Carter Road, Bandra, Bakes Behind began as
+              a passion project of founder Devendra Gupta. What started as a
+              small, local boulangerie supply kitchen soon attracted coffee
+              enthusiasts and dessert lovers from all over Mumbai.
+            </p>
+            <p class="about-paragraph">
+              Over the years, we expanded our recipes to cover intricate French
+              laminations, custom fondant engineering, and Italian-style
+              sourdough wood-fired pizzas. Today, we are proud to serve as
+              Mumbai’s premier custom cake atelier and artisanal dining café.
+            </p>
+            <a href="#gallery" class="btn btn-primary ripple"
+              >View Our Milestones</a
+            >
+          </div>
+          <div class="story-image-wrapper reveal">
+            <img
+              src="https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=800&q=80"
+              alt="Bakes Behind historic kitchen baking"
+              class="story-img"
+              loading="lazy"
+            />
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 4: Mission & Vision -->
+      <section id="mission-vision" class="mission-vision-section">
+        <div class="container text-center">
+          <span class="section-subtitle">Our Purpose</span>
+          <h2 class="section-title">Why We Do What We Do</h2>
+          <p class="section-desc">
+            Our foundation rests upon clear principles that guide every recipe
+            formulation and customer service experience.
+          </p>
+
+          <div class="grid-2" style="margin-top: var(--spacing-xl)">
+            <div
+              class="mv-card glass-panel reveal"
+              style="padding: var(--spacing-xl)"
+            >
+              <i
+                data-lucide="target"
+                class="icon-gold"
+                style="
+                  width: 48px;
+                  height: 48px;
+                  margin-bottom: var(--spacing-md);
+                "
+              ></i>
+              <h3
+                style="
+                  color: var(--color-brown);
+                  margin-bottom: var(--spacing-sm);
+                "
+              >
+                Our Mission
+              </h3>
+              <p style="color: var(--color-text-light); line-height: 1.6">
+                To craft pure, artisanal delights that bring communities
+                together, honoring health with real organic ingredients, and
+                offering a sweet escape from the rush of daily life.
+              </p>
+            </div>
+            <div
+              class="mv-card glass-panel reveal"
+              style="padding: var(--spacing-xl)"
+            >
+              <i
+                data-lucide="eye"
+                class="icon-gold"
+                style="
+                  width: 48px;
+                  height: 48px;
+                  margin-bottom: var(--spacing-md);
+                "
+              ></i>
+              <h3
+                style="
+                  color: var(--color-brown);
+                  margin-bottom: var(--spacing-sm);
+                "
+              >
+                Our Vision
+              </h3>
+              <p style="color: var(--color-text-light); line-height: 1.6">
+                To be recognized as India’s premier luxury patisserie brand,
+                setting global standards for pastry design, ingredient
+                transparency, and specialty café culture.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 5: Why Choose Us -->
+      <section
+        id="why-us"
+        class="why-us-section"
+        style="background-color: var(--color-beige-light)"
+      >
+        <div class="container">
+          <div class="text-center">
+            <span class="section-subtitle">Pure Excellence</span>
+            <h2 class="section-title">The Bakes Behind Standard</h2>
+            <p class="section-desc">
+              We differentiate our craft by adhering to strict standards of
+              ingredients, logistics, and visual art.
+            </p>
+          </div>
+
+          <div class="about-why-us-row reveal">
+            <div class="why-card glass-panel">
+              <div class="why-icon-circle">
+                <i data-lucide="wheat"></i>
+              </div>
+              <h6>100% Organic Flour</h6>
+              <p>
+                Stone-ground heritage flours containing zero chemical bleaching
+                agents.
+              </p>
+            </div>
+            <div class="why-card glass-panel">
+              <div class="why-icon-circle">
+                <i data-lucide="heart"></i>
+              </div>
+              <h6>Preservative-Free</h6>
+              <p>
+                Baked fresh daily without synthetic softeners, colors, or
+                stabilizers.
+              </p>
+            </div>
+            <div class="why-card glass-panel">
+              <div class="why-icon-circle">
+                <i data-lucide="truck"></i>
+              </div>
+              <h6>Safe Cold-Delivery</h6>
+              <p>
+                Bespoke custom cakes are shipped in temperature-controlled
+                cooled vans.
+              </p>
+            </div>
+            <div class="why-card glass-panel">
+              <div class="why-icon-circle">
+                <i data-lucide="sparkles"></i>
+              </div>
+              <h6>Custom Fine Art</h6>
+              <p>
+                Intricate, hand-sculpted celebration cake centerpieces tailored
+                for you.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 6: Meet Our Chefs -->
+      <section id="chefs" class="chefs-section">
+        <div class="container">
+          <div class="text-center">
+            <span class="section-subtitle">Master Artisans</span>
+            <h2 class="section-title">Behind the Mixing Bowls</h2>
+            <p class="section-desc">
+              Meet the talented pastry chefs and artisan bakers dedicated to
+              pushing culinary boundaries.
+            </p>
+          </div>
+
+          <div
+            class="grid-3-chefs reveal"
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+              gap: var(--spacing-lg);
+              margin-top: var(--spacing-xl);
+            "
+          >
+            <!-- Chef 1 -->
+            <div
+              class="chef-card glass-panel"
+              style="
+                overflow: hidden;
+                text-align: center;
+                border-radius: var(--border-radius-md);
+              "
+            >
+              <div style="height: 320px; overflow: hidden; position: relative">
+                <img
+                  src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=500&q=80"
+                  alt="Chef Devendra Gupta"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                  loading="lazy"
+                />
+              </div>
+              <div style="padding: var(--spacing-md)">
+                <h4 style="color: var(--color-brown)">Devendra Gupta</h4>
+                <p
+                  style="
+                    color: var(--color-gold);
+                    font-size: 0.85rem;
+                    text-transform: uppercase;
+                    font-weight: 600;
+                    margin-bottom: var(--spacing-xs);
+                  "
+                >
+                  Founder & Master Patissier
+                </p>
+                <p style="font-size: 0.85rem; color: var(--color-text-light)">
+                  Trained in Paris under Michelin-starred pastry masters with
+                  15+ years of craft.
+                </p>
+              </div>
+            </div>
+            <!-- Chef 2 -->
+            <div
+              class="chef-card glass-panel"
+              style="
+                overflow: hidden;
+                text-align: center;
+                border-radius: var(--border-radius-md);
+              "
+            >
+              <div style="height: 320px; overflow: hidden; position: relative">
+                <img
+                  src="https://images.unsplash.com/photo-1581092918056-0c4c3acd3789?auto=format&fit=crop&w=500&q=80"
+                  alt="Chef Maria Fernandes"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                  loading="lazy"
+                />
+              </div>
+              <div style="padding: var(--spacing-md)">
+                <h4 style="color: var(--color-brown)">Maria Fernandes</h4>
+                <p
+                  style="
+                    color: var(--color-gold);
+                    font-size: 0.85rem;
+                    text-transform: uppercase;
+                    font-weight: 600;
+                    margin-bottom: var(--spacing-xs);
+                  "
+                >
+                  Head Cake Designer
+                </p>
+                <p style="font-size: 0.85rem; color: var(--color-text-light)">
+                  Sculpts royal-tiered celebration cakes using hand-pulled sugar
+                  and edible gold.
+                </p>
+              </div>
+            </div>
+            <!-- Chef 3 -->
+            <div
+              class="chef-card glass-panel"
+              style="
+                overflow: hidden;
+                text-align: center;
+                border-radius: var(--border-radius-md);
+              "
+            >
+              <div style="height: 320px; overflow: hidden; position: relative">
+                <img
+                  src="https://images.unsplash.com/photo-1607604276583-eef5d076aa5f?auto=format&fit=crop&w=500&q=80"
+                  alt="Marcus Aurelius"
+                  style="width: 100%; height: 100%; object-fit: cover"
+                  loading="lazy"
+                />
+              </div>
+              <div style="padding: var(--spacing-md)">
+                <h4 style="color: var(--color-brown)">Marcus Aurelius</h4>
+                <p
+                  style="
+                    color: var(--color-gold);
+                    font-size: 0.85rem;
+                    text-transform: uppercase;
+                    font-weight: 600;
+                    margin-bottom: var(--spacing-xs);
+                  "
+                >
+                  Master Sourdough Baker
+                </p>
+                <p style="font-size: 0.85rem; color: var(--color-text-light)">
+                  Preserves our 12-year-old sourdough starter culture for
+                  artisanal loaves.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 7: Featured Cakes -->
+      <section
+        id="featured-cakes"
+        class="featured-cakes-section"
+        style="background-color: var(--color-beige-light)"
+      >
+        <div class="container">
+          <div class="text-center">
+            <span class="section-subtitle">Showstoppers</span>
+            <h2 class="section-title">Signature Cakes Gallery</h2>
+            <p class="section-desc">
+              Glimpse our masterfully engineered centerpieces built to elevate
+              your special celebration.
+            </p>
+          </div>
+
+          <div
+            class="grid-2 align-center reveal"
+            style="margin-top: var(--spacing-xl)"
+          >
+            <div
+              style="
+                border: 8px solid var(--color-white);
+                border-radius: var(--border-radius-lg);
+                overflow: hidden;
+                box-shadow: var(--shadow-lg);
+              "
+            >
+              <img
+                src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&fit=crop&w=800&q=80"
+                alt="Signature Wedding Cake"
+                style="width: 100%; display: block"
+                loading="lazy"
+              />
+            </div>
+            <div>
+              <h3
+                style="
+                  color: var(--color-brown);
+                  font-size: 1.8rem;
+                  margin-bottom: var(--spacing-sm);
+                "
+              >
+                The Royal Botanist Wedding Cake
+              </h3>
+              <p class="about-paragraph">
+                Designed with 4 tiers of moist vanilla bean cake layered with
+                fresh forest berry compote. Adorned with delicate, hand-sculpted
+                wafer-paper florals, white chocolate pearls, and 24K edible gold
+                flakes painting.
+              </p>
+              <p class="about-paragraph">
+                Every tier is custom-reinforced to maintain absolute structural
+                integrity under display lightings, making it a beautiful and
+                delicious focal point for your wedding reception.
+              </p>
+              <a href="#booking-section" class="btn btn-primary ripple"
+                >Enquire About Custom Wedding Cakes</a
+              >
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 8: Bakery Collection -->
+      <section id="bakery-collection" class="bakery-collection-section">
+        <div class="container">
+          <div class="text-center">
+            <span class="section-subtitle">Artisanal Viennoiserie</span>
+            <h2 class="section-title">The Bakery Collection</h2>
+            <p class="section-desc">
+              Freshly laminated French pastries, organic rustic sourdough, and
+              gourmet cookies baked daily.
+            </p>
+          </div>
+
+          <div
+            class="grid-3 reveal"
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+              gap: var(--spacing-lg);
+              margin-top: var(--spacing-xl);
+            "
+          >
+            <div class="product-card">
+              <div class="product-img-wrapper">
+                <img
+                  src="assets/images/croissant.png"
+                  alt="Butter Croissant"
+                  class="product-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-details">
+                <h3 class="product-title">Flaky Butter Croissant</h3>
+                <p class="product-desc">
+                  72-hour laminated sourdough puff pastry made with premium
+                  imported French Normandy butter.
+                </p>
+                <div class="product-footer">
+                  <span class="product-price">₹180</span>
+                  <a
+                    href="#booking-section"
+                    class="btn btn-outline btn-sm ripple"
+                    >Order Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1608198093002-ad4e005484ec?auto=format&fit=crop&w=600&q=80"
+                  alt="Pain au Chocolat"
+                  class="product-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-details">
+                <h3 class="product-title">Pain au Chocolat</h3>
+                <p class="product-desc">
+                  Golden laminated puff pastry wrapper enclosing two decadent
+                  bars of 64% Valrhona dark chocolate.
+                </p>
+                <div class="product-footer">
+                  <span class="product-price">₹220</span>
+                  <a
+                    href="#booking-section"
+                    class="btn btn-outline btn-sm ripple"
+                    >Order Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1519869325930-281384150729?auto=format&fit=crop&w=600&q=80"
+                  alt="Blueberry Tart"
+                  class="product-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-details">
+                <h3 class="product-title">Blueberry Cheese Tart</h3>
+                <p class="product-desc">
+                  Rich almond shortcrust pastry filled with baked cream cheese
+                  mousse and wild Canadian blueberries.
+                </p>
+                <div class="product-footer">
+                  <span class="product-price">₹240</span>
+                  <a
+                    href="#booking-section"
+                    class="btn btn-outline btn-sm ripple"
+                    >Order Now</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 9: Café Menu -->
+      <section
+        id="cafe-menu"
+        class="cafe-menu-section"
+        style="background-color: var(--color-beige-light)"
+      >
+        <div class="container">
+          <div class="text-center">
+            <span class="section-subtitle">Warm Indulgence</span>
+            <h2 class="section-title">Artisanal Café Savories</h2>
+            <p class="section-desc">
+              Gourmet hot dishes, wood-fired sourdough pizzas, and grilled
+              sandwiches prepared fresh to order.
+            </p>
+          </div>
+
+          <div
+            class="grid-3 reveal"
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+              gap: var(--spacing-lg);
+              margin-top: var(--spacing-xl);
+            "
+          >
+            <div class="product-card">
+              <div class="product-img-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1604382354936-07c5d9983bd3?auto=format&fit=crop&w=600&q=80"
+                  alt="Sourdough Margherita Pizza"
+                  class="product-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-details">
+                <h3 class="product-title">Sourdough Margherita</h3>
+                <p class="product-desc">
+                  Neapolitan style crust made from 48h sourdough, San Marzano
+                  sauce, fresh buffalo mozzarella, and basil.
+                </p>
+                <div class="product-footer">
+                  <span class="product-price">₹490</span>
+                  <a
+                    href="#booking-section"
+                    class="btn btn-outline btn-sm ripple"
+                    >Order Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1521390188846-e2a3a97453a0?auto=format&fit=crop&w=600&q=80"
+                  alt="Pesto Chicken Sandwich"
+                  class="product-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-details">
+                <h3 class="product-title">Gourmet Pesto Chicken Panini</h3>
+                <p class="product-desc">
+                  Grilled chicken breast, basil pesto, heirloom tomatoes, and
+                  melted provolone inside grilled sourdough.
+                </p>
+                <div class="product-footer">
+                  <span class="product-price">₹380</span>
+                  <a
+                    href="#booking-section"
+                    class="btn btn-outline btn-sm ripple"
+                    >Order Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80"
+                  alt="Quinoa Burger"
+                  class="product-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-details">
+                <h3 class="product-title">Artisanal Quinoa Veggie Burger</h3>
+                <p class="product-desc">
+                  Spiced quinoa patty, mature cheddar cheese, caramelized
+                  onions, toasted brioche bun, house special sauce.
+                </p>
+                <div class="product-footer">
+                  <span class="product-price">₹350</span>
+                  <a
+                    href="#booking-section"
+                    class="btn btn-outline btn-sm ripple"
+                    >Order Now</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 10: Coffee & Beverages -->
+      <section id="beverages" class="beverages-section">
+        <div class="container">
+          <div class="text-center">
+            <span class="section-subtitle">Premium Brews</span>
+            <h2 class="section-title">Specialty Coffee & Beverages</h2>
+            <p class="section-desc">
+              Single-origin Arabica espresso pulls, chilled iced macchiatos, and
+              gourmet shakes.
+            </p>
+          </div>
+
+          <div
+            class="grid-3 reveal"
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+              gap: var(--spacing-lg);
+              margin-top: var(--spacing-xl);
+            "
+          >
+            <div class="product-card">
+              <div class="product-img-wrapper">
+                <img
+                  src="assets/images/coffee.png"
+                  alt="Espresso Flat White"
+                  class="product-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-details">
+                <h3 class="product-title">Artisanal Flat White</h3>
+                <p class="product-desc">
+                  Double shot of single-origin Sidamo Ethiopian Arabica espresso
+                  combined with micro-foamed milk.
+                </p>
+                <div class="product-footer">
+                  <span class="product-price">₹240</span>
+                  <a
+                    href="#booking-section"
+                    class="btn btn-outline btn-sm ripple"
+                    >Order Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=600&q=80"
+                  alt="Iced Macchiato"
+                  class="product-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-details">
+                <h3 class="product-title">Iced Salted Caramel Macchiato</h3>
+                <p class="product-desc">
+                  Chilled espresso poured over ice, layered with house salted
+                  caramel drizzle, vanilla syrup, sea salt flakes.
+                </p>
+                <div class="product-footer">
+                  <span class="product-price">₹280</span>
+                  <a
+                    href="#booking-section"
+                    class="btn btn-outline btn-sm ripple"
+                    >Order Now</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="product-card">
+              <div class="product-img-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1572490122747-3968b75cc699?auto=format&fit=crop&w=600&q=80"
+                  alt="Belgian Fudge Milkshake"
+                  class="product-img"
+                  loading="lazy"
+                />
+              </div>
+              <div class="product-details">
+                <h3 class="product-title">Belgian Chocolate Fudge Shake</h3>
+                <p class="product-desc">
+                  Creamy house chocolate gelato blended with Valrhona fudge
+                  syrup and organic cream dairy milk.
+                </p>
+                <div class="product-footer">
+                  <span class="product-price">₹320</span>
+                  <a
+                    href="#booking-section"
+                    class="btn btn-outline btn-sm ripple"
+                    >Order Now</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 11: Custom Cake Services -->
+      <section
+        id="custom-cake-services"
+        class="custom-cake-services-section"
+        style="background-color: var(--color-beige-light)"
+      >
+        <div class="container">
+          <div class="text-center">
+            <span class="section-subtitle">Tailored Desserts</span>
+            <h2 class="section-title">Custom Cake Consultations</h2>
+            <p class="section-desc">
+              How we bring your dream celebration centerpiece from sketch to
+              reality.
+            </p>
+          </div>
+
+          <div
+            class="grid-3 reveal"
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+              gap: var(--spacing-lg);
+              margin-top: var(--spacing-xl);
+            "
+          >
+            <div
+              class="step-card glass-panel"
+              style="
+                padding: var(--spacing-lg);
+                text-align: center;
+                border-radius: var(--border-radius-md);
+              "
+            >
+              <div
+                class="why-icon-circle"
+                style="
+                  background-color: var(--color-gold);
+                  color: var(--color-white);
+                "
+              >
+                1
+              </div>
+              <h4
+                style="color: var(--color-brown); margin: var(--spacing-xs) 0"
+              >
+                Step 1: Design Sketch
+              </h4>
+              <p style="font-size: 0.85rem; color: var(--color-text-light)">
+                Share reference images, guest count, flavor preferences, and
+                delivery date through our Customizer Wizard below.
+              </p>
+            </div>
+            <div
+              class="step-card glass-panel"
+              style="
+                padding: var(--spacing-lg);
+                text-align: center;
+                border-radius: var(--border-radius-md);
+              "
+            >
+              <div
+                class="why-icon-circle"
+                style="
+                  background-color: var(--color-gold);
+                  color: var(--color-white);
+                "
+              >
+                2
+              </div>
+              <h4
+                style="color: var(--color-brown); margin: var(--spacing-xs) 0"
+              >
+                Step 2: Consultation
+              </h4>
+              <p style="font-size: 0.85rem; color: var(--color-text-light)">
+                Our design team contacts you via WhatsApp to align color
+                swatches, cake display conditions, and taste testing boxes.
+              </p>
+            </div>
+            <div
+              class="step-card glass-panel"
+              style="
+                padding: var(--spacing-lg);
+                text-align: center;
+                border-radius: var(--border-radius-md);
+              "
+            >
+              <div
+                class="why-icon-circle"
+                style="
+                  background-color: var(--color-gold);
+                  color: var(--color-white);
+                "
+              >
+                3
+              </div>
+              <h4
+                style="color: var(--color-brown); margin: var(--spacing-xs) 0"
+              >
+                Step 3: Baking & Shipping
+              </h4>
+              <p style="font-size: 0.85rem; color: var(--color-text-light)">
+                We bake with pure, organic ingredients and deliver securely on
+                your date in a refrigerated van to maintain integrity.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 12: Occasion Cakes -->
+      <section id="occasions" class="occasions-section">
+        <div class="container">
+          <div class="text-center">
+            <span class="section-subtitle">Milestones</span>
+            <h2 class="section-title">Cakes for Every Occasion</h2>
+            <p class="section-desc">
+              Tailor-made designs created to fit the exact theme of your
+              celebration event.
+            </p>
+          </div>
+
+          <div
+            class="grid-4 reveal"
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+              gap: var(--spacing-md);
+              margin-top: var(--spacing-xl);
+            "
+          >
+            <div
+              class="occasion-card glass-panel"
+              style="overflow: hidden; border-radius: var(--border-radius-md)"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1535254973040-607b474cb50d?auto=format&fit=crop&w=600&q=80"
+                alt="Wedding Cake"
+                style="width: 100%; height: 200px; object-fit: cover"
+                loading="lazy"
+              />
+              <h4
+                style="
+                  padding: var(--spacing-sm) var(--spacing-md) 0
+                    var(--spacing-md);
+                  color: var(--color-brown);
+                "
+              >
+                Wedding Cakes
+              </h4>
+              <p
+                style="
+                  padding: 0 var(--spacing-md) var(--spacing-md)
+                    var(--spacing-md);
+                  font-size: 0.8rem;
+                  color: var(--color-text-light);
+                "
+              >
+                Romantic multi-tiered designs painted with edible gold leaves.
+              </p>
+            </div>
+            <div
+              class="occasion-card glass-panel"
+              style="overflow: hidden; border-radius: var(--border-radius-md)"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1562440499-64c9a111f713?auto=format&fit=crop&w=600&q=80"
+                alt="Birthday Cake"
+                style="width: 100%; height: 200px; object-fit: cover"
+                loading="lazy"
+              />
+              <h4
+                style="
+                  padding: var(--spacing-sm) var(--spacing-md) 0
+                    var(--spacing-md);
+                  color: var(--color-brown);
+                "
+              >
+                Birthday Cakes
+              </h4>
+              <p
+                style="
+                  padding: 0 var(--spacing-md) var(--spacing-md)
+                    var(--spacing-md);
+                  font-size: 0.8rem;
+                  color: var(--color-text-light);
+                "
+              >
+                Playful chocolate fudge themes and colorful sprinkles tiers.
+              </p>
+            </div>
+            <div
+              class="occasion-card glass-panel"
+              style="overflow: hidden; border-radius: var(--border-radius-md)"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1516685018646-549198525c1b?auto=format&fit=crop&w=600&q=80"
+                alt="Anniversary Cake"
+                style="width: 100%; height: 200px; object-fit: cover"
+                loading="lazy"
+              />
+              <h4
+                style="
+                  padding: var(--spacing-sm) var(--spacing-md) 0
+                    var(--spacing-md);
+                  color: var(--color-brown);
+                "
+              >
+                Anniversary Cakes
+              </h4>
+              <p
+                style="
+                  padding: 0 var(--spacing-md) var(--spacing-md)
+                    var(--spacing-md);
+                  font-size: 0.8rem;
+                  color: var(--color-text-light);
+                "
+              >
+                Pastel custom-textured tiers celebrating years of shared
+                devotion.
+              </p>
+            </div>
+            <div
+              class="occasion-card glass-panel"
+              style="overflow: hidden; border-radius: var(--border-radius-md)"
+            >
+              <img
+                src="https://images.unsplash.com/photo-1464349110291-14558f48b53c?auto=format&fit=crop&w=600&q=80"
+                alt="Corporate Event Cake"
+                style="width: 100%; height: 200px; object-fit: cover"
+                loading="lazy"
+              />
+              <h4
+                style="
+                  padding: var(--spacing-sm) var(--spacing-md) 0
+                    var(--spacing-md);
+                  color: var(--color-brown);
+                "
+              >
+                Corporate Cakes
+              </h4>
+              <p
+                style="
+                  padding: 0 var(--spacing-md) var(--spacing-md)
+                    var(--spacing-md);
+                  font-size: 0.8rem;
+                  color: var(--color-text-light);
+                "
+              >
+                Clean geometry cake designs featuring corporate emblem prints.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 13: Best Sellers -->
+      <section
+        id="bestsellers"
+        class="bestsellers-section"
+        style="background-color: var(--color-beige-light)"
+      >
+        <div class="container">
+          <div class="section-header-flex">
+            <div>
+              <span class="section-subtitle">Customer Favorites</span>
+              <h2 class="section-title">The Best Sellers</h2>
+            </div>
+            <a href="#menu" class="btn btn-outline ripple">View Full Menu</a>
+          </div>
+
+          <div class="products-grid reveal" id="bestsellers-grid">
+            <!-- Dynamic product cards will be loaded here via Javascript -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 14: Special Offers -->
+      <section id="special-offers" class="special-offers-section">
+        <div class="container">
+          <div class="text-center">
+            <span class="section-subtitle">Exclusive Savings</span>
+            <h2 class="section-title">Special Bundles & Offers</h2>
+            <p class="section-desc">
+              Gourmet combo boxes designed to offer tasting variety at absolute
+              premium pricing.
+            </p>
+          </div>
+
+          <div class="grid-2 reveal" style="margin-top: var(--spacing-xl)">
+            <div
+              class="offer-card glass-panel"
+              style="
+                padding: var(--spacing-lg);
+                border-radius: var(--border-radius-md);
+                display: flex;
+                flex-wrap: wrap;
+                gap: var(--spacing-md);
+                align-items: center;
+              "
+            >
+              <img
+                src="https://images.unsplash.com/photo-1550617931-e17a7b70dce2?auto=format&fit=crop&w=300&q=80"
+                alt="Pastry Box Deal"
+                style="
+                  width: 150px;
+                  height: 150px;
+                  object-fit: cover;
+                  border-radius: var(--border-radius-sm);
+                "
+                loading="lazy"
+              />
+              <div style="flex-grow: 1; min-width: 200px">
+                <span
+                  class="product-badge"
+                  style="
+                    position: static;
+                    margin-bottom: var(--spacing-xs);
+                    display: inline-block;
+                  "
+                  >Weekend Special</span
+                >
+                <h4 style="color: var(--color-brown)">
+                  The High-Tea Assorted Box
+                </h4>
+                <p
+                  style="
+                    font-size: 0.85rem;
+                    color: var(--color-text-light);
+                    margin-bottom: var(--spacing-sm);
+                  "
+                >
+                  Includes 2 butter croissants, 2 pains au chocolat, and 2
+                  blueberry tarts.
+                </p>
+                <div
+                  style="
+                    display: flex;
+                    gap: var(--spacing-md);
+                    align-items: center;
+                  "
+                >
+                  <span
+                    class="product-price"
+                    style="font-size: 1.4rem; color: var(--color-brown)"
+                    >₹999
+                    <span
+                      style="
+                        font-size: 0.9rem;
+                        text-decoration: line-through;
+                        color: var(--color-text-light);
+                      "
+                      >₹1,280</span
+                    ></span
+                  >
+                  <a
+                    href="#booking-section"
+                    class="btn btn-primary btn-sm ripple"
+                    >Claim Deal</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div
+              class="offer-card glass-panel"
+              style="
+                padding: var(--spacing-lg);
+                border-radius: var(--border-radius-md);
+                display: flex;
+                flex-wrap: wrap;
+                gap: var(--spacing-md);
+                align-items: center;
+              "
+            >
+              <img
+                src="assets/images/coffee.png"
+                alt="Coffee Croissant combo"
+                style="
+                  width: 150px;
+                  height: 150px;
+                  object-fit: cover;
+                  border-radius: var(--border-radius-sm);
+                "
+                loading="lazy"
+              />
+              <div style="flex-grow: 1; min-width: 200px">
+                <span
+                  class="product-badge"
+                  style="
+                    position: static;
+                    margin-bottom: var(--spacing-xs);
+                    display: inline-block;
+                  "
+                  >Daily Breakfast</span
+                >
+                <h4 style="color: var(--color-brown)">
+                  Sourdough & Coffee Combo
+                </h4>
+                <p
+                  style="
+                    font-size: 0.85rem;
+                    color: var(--color-text-light);
+                    margin-bottom: var(--spacing-sm);
+                  "
+                >
+                  Enjoy 1 freshly pulled artisanal Flat White coffee paired with
+                  1 warm butter croissant.
+                </p>
+                <div
+                  style="
+                    display: flex;
+                    gap: var(--spacing-md);
+                    align-items: center;
+                  "
+                >
+                  <span
+                    class="product-price"
+                    style="font-size: 1.4rem; color: var(--color-brown)"
+                    >₹299
+                    <span
+                      style="
+                        font-size: 0.9rem;
+                        text-decoration: line-through;
+                        color: var(--color-text-light);
+                      "
+                      >₹420</span
+                    ></span
+                  >
+                  <a
+                    href="#booking-section"
+                    class="btn btn-primary btn-sm ripple"
+                    >Claim Deal</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 15: Full Menu Section -->
+      <section
+        id="menu"
+        class="menu-section"
+        style="background-color: var(--color-beige-light)"
+      >
+        <div class="container">
+          <div class="text-center">
+            <span class="section-subtitle">Indulge Yourself</span>
+            <h2 class="section-title">Our Masterpiece Menu</h2>
+            <p class="section-desc">
+              Filter and search through our extensive collection of sweets,
+              savories, and premium brews.
+            </p>
+          </div>
+
+          <!-- Menu Search and Filter Controls -->
+          <div class="menu-controls-wrapper">
+            <div class="search-box-container">
+              <i data-lucide="search" class="search-icon"></i>
+              <input
+                type="text"
+                id="menu-search"
+                placeholder="Search menu (e.g., Croissant, Mocha, Sourdough)..."
+                aria-label="Search Menu"
+              />
+            </div>
+
+            <div class="menu-tabs" id="menu-tabs">
+              <button class="menu-tab-btn active" data-filter="all">
+                All Items
+              </button>
+              <button class="menu-tab-btn" data-filter="cakes">Cakes</button>
+              <button class="menu-tab-btn" data-filter="pastries">
+                Pastries & Cookies
+              </button>
+              <button class="menu-tab-btn" data-filter="savory">
+                Pizza & Sandwiches
+              </button>
+              <button class="menu-tab-btn" data-filter="beverages">
+                Coffee & Shakes
+              </button>
+            </div>
+          </div>
+
+          <!-- Menu Display Grid -->
+          <div class="menu-products-grid reveal" id="menu-products-grid">
+            <!-- Dynamically filled with products by Category -->
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 16: Interactive Customizer & Booking Forms -->
+      <section id="booking-section" class="booking-section">
+        <div class="container">
+          <div class="text-center">
+            <span class="section-subtitle">Tailored For You</span>
+            <h2 class="section-title">Interactive Bookings & Custom Orders</h2>
+            <p class="section-desc">
+              Design your own cake with our customizer, secure a premium table
+              in our cafe, or enquire about custom events.
+            </p>
+          </div>
+
+          <div class="booking-tabs">
+            <button class="booking-tab-btn active" data-form="cake-customizer">
+              <i data-lucide="cake"></i> Custom Cake Designer
+            </button>
+            <button class="booking-tab-btn" data-form="table-booking">
+              <i data-lucide="calendar"></i> Reserve a Table
+            </button>
+            <button class="booking-tab-btn" data-form="event-inquiry">
+              <i data-lucide="sparkles"></i> Event Catering Inquiry
+            </button>
+          </div>
+
+          <div class="booking-forms-container glass-panel reveal">
+            <!-- FORM A: Cake Customizer Wizard -->
+            <form id="form-cake-customizer" class="booking-form active-form">
+              <div class="form-grid">
+                <div class="form-inputs-side">
+                  <div class="form-group">
+                    <label for="cake-flavour">Select Flavour *</label>
+                    <select id="cake-flavour" required>
+                      <option
+                        value="belgian-chocolate"
+                        data-price-multiplier="1.0"
+                      >
+                        Belgian Chocolate Truffle (Standard)
+                      </option>
+                      <option
+                        value="madagascar-vanilla"
+                        data-price-multiplier="0.95"
+                      >
+                        Madagascar Vanilla Bean & Berry
+                      </option>
+                      <option value="red-velvet" data-price-multiplier="1.1">
+                        Royal Red Velvet with Cream Cheese
+                      </option>
+                      <option
+                        value="salted-caramel"
+                        data-price-multiplier="1.15"
+                      >
+                        Salted Caramel Hazelnut Praline
+                      </option>
+                      <option
+                        value="pistachio-rose"
+                        data-price-multiplier="1.3"
+                      >
+                        Premium Persian Pistachio & Rose
+                      </option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="cake-weight">Cake Weight *</label>
+                    <select id="cake-weight" required>
+                      <option value="1.0" data-weight-price="1200">
+                        1.0 Kg (Serves 6-8) - ₹1,200 Base
+                      </option>
+                      <option value="1.5" data-weight-price="1800">
+                        1.5 Kg (Serves 10-12) - ₹1,800 Base
+                      </option>
+                      <option value="2.0" data-weight-price="2400">
+                        2.0 Kg (Serves 15-18) - ₹2,400 Base
+                      </option>
+                      <option value="3.0" data-weight-price="3600">
+                        3.0 Kg (Serves 25+) - ₹3,600 Base
+                      </option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="cake-design">Design Theme Tier *</label>
+                    <select id="cake-design" required>
+                      <option value="minimalist" data-design-price="200">
+                        Minimalist Pastel (Frosted with gold foil highlights) -
+                        +₹200
+                      </option>
+                      <option value="floral" data-design-price="500">
+                        Botanical Elegance (Fresh edible flowers & pearls) -
+                        +₹500
+                      </option>
+                      <option value="sculpted" data-design-price="1000">
+                        Luxury Sculpted (Hand-molded chocolate art) - +₹1,000
+                      </option>
+                      <option value="fondant-premium" data-design-price="1500">
+                        Royal Fondant theme (Detailed customization) - +₹1,500
+                      </option>
+                    </select>
+                  </div>
+
+                  <div class="form-group">
+                    <label for="cake-message"
+                      >Message on Cake (Max 40 chars)</label
+                    >
+                    <input
+                      type="text"
+                      id="cake-message"
+                      placeholder="e.g., Happy 25th Birthday, Rohan!"
+                      maxlength="40"
+                    />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="cake-date"
+                      >Preferred Delivery/Pickup Date *</label
+                    >
+                    <input type="date" id="cake-date" required />
+                  </div>
+
+                  <div class="form-group">
+                    <label for="cake-instructions">Special Instructions</label>
+                    <textarea
+                      id="cake-instructions"
+                      rows="3"
+                      placeholder="Tell us about food allergies, specific color themes, or delivery requirements..."
+                    ></textarea>
+                  </div>
+                </div>
+
+                <!-- Live Summary Box -->
+                <div class="form-summary-side">
+                  <div class="summary-box">
+                    <h4>Order Summary Estimate</h4>
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-row">
+                      <span>Base Cake:</span>
+                      <span id="summary-base">₹1,200</span>
+                    </div>
+                    <div class="summary-row">
+                      <span>Flavour Premium:</span>
+                      <span id="summary-flavour">₹0</span>
+                    </div>
+                    <div class="summary-row">
+                      <span>Design Detail:</span>
+                      <span id="summary-design">₹200</span>
+                    </div>
+
+                    <div class="summary-divider"></div>
+
+                    <div class="summary-row total-row">
+                      <span>Estimated Total:</span>
+                      <span id="summary-total" class="text-gold">₹1,400</span>
+                    </div>
+
+                    <p class="summary-note">
+                      * This is an estimated price. Final price will be
+                      confirmed by our customer support representative based on
+                      design complexity.
+                    </p>
+
+                    <div class="form-user-details">
+                      <div class="form-group">
+                        <input
+                          type="text"
+                          id="cake-name"
+                          placeholder="Your Name *"
+                          required
+                        />
+                      </div>
+                      <div class="form-group">
+                        <input
+                          type="tel"
+                          id="cake-phone"
+                          placeholder="Your Mobile Number *"
+                          required
+                        />
+                      </div>
+                    </div>
+
+                    <button
+                      type="submit"
+                      class="btn btn-primary btn-block ripple"
+                    >
+                      <i data-lucide="send"></i> Submit Order Inquiry via
+                      WhatsApp
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </form>
+
+            <!-- FORM B: Table Booking Form -->
+            <form id="form-table-booking" class="booking-form">
+              <div class="form-standard-grid">
+                <div class="form-group">
+                  <label for="booking-name">Full Name *</label>
+                  <input
+                    type="text"
+                    id="booking-name"
+                    placeholder="Enter your full name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="booking-phone">Phone Number *</label>
+                  <input
+                    type="tel"
+                    id="booking-phone"
+                    placeholder="Enter mobile number"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="booking-guests">Number of Guests *</label>
+                  <select id="booking-guests" required>
+                    <option value="2">2 Guests</option>
+                    <option value="3">3 Guests</option>
+                    <option value="4">4 Guests</option>
+                    <option value="6">6 Guests</option>
+                    <option value="8">8+ Guests (Requires review)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="booking-date">Date *</label>
+                  <input type="date" id="booking-date" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="booking-time">Time Slot *</label>
+                  <select id="booking-time" required>
+                    <option value="08:30">08:30 AM (Breakfast)</option>
+                    <option value="10:00">10:00 AM (Brunch)</option>
+                    <option value="12:30">12:30 PM (Lunch)</option>
+                    <option value="15:00">03:00 PM (High Tea)</option>
+                    <option value="17:30">05:30 PM (Evening Snacks)</option>
+                    <option value="19:00">07:00 PM (Dinner)</option>
+                    <option value="20:30">08:30 PM (Dinner)</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="booking-seating">Seating Preference</label>
+                  <select id="booking-seating">
+                    <option value="no-preference">No Preference</option>
+                    <option value="indoor-glass">
+                      Indoor (Glasshouse View)
+                    </option>
+                    <option value="outdoor-terrace">
+                      Outdoor (Garden Terrace)
+                    </option>
+                    <option value="cozy-corner">Cozy Fireplace Corner</option>
+                  </select>
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="booking-special"
+                    >Special Occasion / Requests</label
+                  >
+                  <textarea
+                    id="booking-special"
+                    rows="3"
+                    placeholder="Let us know if it is an anniversary, birthday, or if you have specific dietary considerations..."
+                  ></textarea>
+                </div>
+              </div>
+
+              <div class="form-footer-action">
+                <button type="submit" class="btn btn-primary ripple">
+                  <i data-lucide="check-square"></i> Book Table via WhatsApp
+                </button>
+              </div>
+            </form>
+
+            <!-- FORM C: Event Catering Inquiry Form -->
+            <form id="form-event-inquiry" class="booking-form">
+              <div class="form-standard-grid">
+                <div class="form-group">
+                  <label for="event-name">Organizer Name *</label>
+                  <input
+                    type="text"
+                    id="event-name"
+                    placeholder="Your name or organization"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="event-phone">Phone Number *</label>
+                  <input
+                    type="tel"
+                    id="event-phone"
+                    placeholder="Your mobile number"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="event-type">Type of Event *</label>
+                  <select id="event-type" required>
+                    <option value="wedding">Wedding Reception</option>
+                    <option value="birthday-party">
+                      Grand Birthday Celebration
+                    </option>
+                    <option value="corporate">Corporate Hi-Tea</option>
+                    <option value="baby-shower">Baby Shower</option>
+                    <option value="other-catering">Other Celebration</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="event-pax">Estimated Guest Count *</label>
+                  <input
+                    type="number"
+                    id="event-pax"
+                    min="15"
+                    placeholder="Min. 15 guests"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="event-date">Event Date *</label>
+                  <input type="date" id="event-date" required />
+                </div>
+
+                <div class="form-group">
+                  <label for="event-budget"
+                    >Estimated Budget per head (INR)</label
+                  >
+                  <input
+                    type="number"
+                    id="event-budget"
+                    placeholder="e.g., 500"
+                    min="250"
+                  />
+                </div>
+
+                <div class="form-group full-width">
+                  <label for="event-menu-req">Catering Menu Requirements</label>
+                  <textarea
+                    id="event-menu-req"
+                    rows="4"
+                    placeholder="Briefly describe what you'd like (e.g., Assorted pastries, sliders, sourdough bread bars, cold coffees, dessert counter)..."
+                    required
+                  ></textarea>
+                </div>
+              </div>
+
+              <div class="form-footer-action">
+                <button type="submit" class="btn btn-primary ripple">
+                  <i data-lucide="file-text"></i> Send Event Inquiry via
+                  WhatsApp
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 15: Gallery -->
+      <section
+        id="gallery"
+        class="gallery-section"
+        style="background-color: var(--color-beige-light)"
+      >
+        <div class="container">
+          <div class="text-center">
+            <span class="section-subtitle">Visual Feasts</span>
+            <h2 class="section-title">The Artisanal Gallery</h2>
+            <p class="section-desc">
+              A visual glimpse into our freshly baked items, customized cakes,
+              and cozy cafe vibes.
+            </p>
+          </div>
+
+          <div class="gallery-filter-tabs">
+            <button class="gallery-tab-btn active" data-gallery-filter="all">
+              All Photos
+            </button>
+            <button class="gallery-tab-btn" data-gallery-filter="cakes">
+              Cakes
+            </button>
+            <button class="gallery-tab-btn" data-gallery-filter="pastries">
+              Pastries
+            </button>
+            <button class="gallery-tab-btn" data-gallery-filter="cafe">
+              Cafe & Coffee
+            </button>
+          </div>
+
+          <div class="gallery-masonry reveal" id="gallery-masonry">
+            <!-- Masonry item 1 -->
+            <div class="gallery-item" data-gallery-cat="cakes">
+              <img
+                src="assets/images/cake.png"
+                alt="Luxury birthday cake design"
+                loading="lazy"
+              />
+              <div class="gallery-overlay">
+                <i data-lucide="maximize2"></i>
+                <h4>Hand-Sculpted Celebration Cake</h4>
+                <p>Vanilla & Fresh Berry Compote</p>
+              </div>
+            </div>
+            <!-- Masonry item 2 -->
+            <div class="gallery-item" data-gallery-cat="pastries">
+              <img
+                src="assets/images/croissant.png"
+                alt="Golden flaky croissant"
+                loading="lazy"
+              />
+              <div class="gallery-overlay">
+                <i data-lucide="maximize2"></i>
+                <h4>French Butter Croissant</h4>
+                <p>72-hour Laminated Sourdough pastry</p>
+              </div>
+            </div>
+            <!-- Masonry item 3 -->
+            <div class="gallery-item" data-gallery-cat="cafe">
+              <img
+                src="assets/images/coffee.png"
+                alt="Latte art on dark table"
+                loading="lazy"
+              />
+              <div class="gallery-overlay">
+                <i data-lucide="maximize2"></i>
+                <h4>Artisanal Latte Art</h4>
+                <p>Single-Origin Ethiopian Arabica</p>
+              </div>
+            </div>
+            <!-- Masonry item 4 -->
+            <div class="gallery-item" data-gallery-cat="cakes">
+              <img
+                src="assets/images/about-us.png"
+                alt="Cake decorating close up"
+                loading="lazy"
+              />
+              <div class="gallery-overlay">
+                <i data-lucide="maximize2"></i>
+                <h4>Gilding the Custom Cake</h4>
+                <p>Edible Gold Leaf Painting</p>
+              </div>
+            </div>
+            <!-- Masonry item 5 -->
+            <div class="gallery-item" data-gallery-cat="cafe">
+              <img
+                src="assets/images/hero-bg.png"
+                alt="Bakes Behind interior view"
+                loading="lazy"
+              />
+              <div class="gallery-overlay">
+                <i data-lucide="maximize2"></i>
+                <h4>Bakes Behind Glasshouse Cafe</h4>
+                <p>Cosy and warm premium dining lounge</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Custom Lightbox Element -->
+      <div
+        id="gallery-lightbox"
+        class="gallery-lightbox"
+        aria-hidden="true"
+        role="dialog"
+      >
+        <button
+          class="lightbox-close"
+          id="lightbox-close"
+          aria-label="Close Lightbox"
+        >
+          &times;
+        </button>
+        <button
+          class="lightbox-prev"
+          id="lightbox-prev"
+          aria-label="Previous Image"
+        >
+          &#10094;
+        </button>
+        <button
+          class="lightbox-next"
+          id="lightbox-next"
+          aria-label="Next Image"
+        >
+          &#10095;
+        </button>
+        <div class="lightbox-content">
+          <img id="lightbox-img" src="" alt="Expanded View" />
+          <div class="lightbox-caption">
+            <h4 id="lightbox-title"></h4>
+            <p id="lightbox-desc"></p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Section 16: Customer Testimonials -->
+      <section id="reviews" class="reviews-section">
+        <div class="container">
+          <div class="text-center">
+            <span class="section-subtitle">Testimonials</span>
+            <h2 class="section-title">What Our Guests Say</h2>
+            <p class="section-desc">
+              Real stories from real lovers of gourmet pastries and warm cafe
+              spaces.
+            </p>
+          </div>
+
+          <div class="testimonial-slider-container reveal">
+            <div class="testimonial-slider" id="testimonial-slider">
+              <!-- Slides loaded dynamically via Javascript -->
+            </div>
+
+            <!-- Testimonial Slider Controls -->
+            <div class="slider-controls">
+              <button
+                class="slider-btn prev-btn"
+                id="reviews-prev"
+                aria-label="Previous Testimonial"
+              >
+                <i data-lucide="chevron-left"></i>
+              </button>
+              <div class="slider-dots" id="reviews-dots"></div>
+              <button
+                class="slider-btn next-btn"
+                id="reviews-next"
+                aria-label="Next Testimonial"
+              >
+                <i data-lucide="chevron-right"></i>
+              </button>
+            </div>
+          </div>
+
+          <!-- Add Review Form Button Trigger -->
+          <div class="text-center review-trigger-wrapper">
+            <button id="btn-show-review-form" class="btn btn-outline ripple">
+              Write a Review
+            </button>
+          </div>
+
+          <!-- Write a Review Form (Hidden by default) -->
+          <div id="review-form-wrapper" class="review-form-wrapper glass-panel">
+            <h4 class="text-center text-gold">Leave Your Honest Experience</h4>
+            <form id="form-user-review">
+              <div class="form-standard-grid">
+                <div class="form-group">
+                  <label for="rev-name">Your Name *</label>
+                  <input
+                    type="text"
+                    id="rev-name"
+                    required
+                    placeholder="e.g., Ananya Sen"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="rev-designation">Tagline/Role</label>
+                  <input
+                    type="text"
+                    id="rev-designation"
+                    placeholder="e.g., Local Guide, Coffee Enthusiast"
+                  />
+                </div>
+                <div class="form-group">
+                  <label for="rev-rating">Rating (Stars) *</label>
+                  <select id="rev-rating" required>
+                    <option value="5">⭐⭐⭐⭐⭐ (5/5 Stars)</option>
+                    <option value="4">⭐⭐⭐⭐ (4/5 Stars)</option>
+                    <option value="3">⭐⭐⭐ (3/5 Stars)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="rev-avatar">Avatar Photo (URL / optional)</label>
+                  <input
+                    type="text"
+                    id="rev-avatar"
+                    placeholder="Leave blank to use default icon"
+                  />
+                </div>
+                <div class="form-group full-width">
+                  <label for="rev-comment">Your Review *</label>
+                  <textarea
+                    id="rev-comment"
+                    rows="3"
+                    required
+                    placeholder="Describe your experience with our cakes or coffee..."
+                  ></textarea>
+                </div>
+              </div>
+              <div class="text-center" style="margin-top: 1.5rem">
+                <button type="submit" class="btn btn-primary ripple">
+                  Publish Review
+                </button>
+                <button
+                  type="button"
+                  id="btn-cancel-review"
+                  class="btn btn-outline ripple"
+                  style="margin-left: 0.5rem"
+                >
+                  Cancel
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 17: Owner's Message Section -->
+      <section
+        id="owner-message"
+        class="owner-message-section"
+        style="background-color: var(--color-beige-light)"
+      >
+        <div class="container">
+          <div class="owner-card glass-panel reveal">
+            <div class="owner-grid">
+              <div class="owner-img-wrapper">
+                <img
+                  src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=500&q=80"
+                  alt="Chef Devendra Gupta, Master Baker & Founder"
+                  class="owner-img"
+                  loading="lazy"
+                />
+                <div class="owner-badge">
+                  <i data-lucide="award"></i> Master Patissier
+                </div>
+              </div>
+              <div class="owner-content">
+                <span class="section-subtitle">A Message from the Founder</span>
+                <h2 class="owner-heading">Crafting Joy, One Layer at a Time</h2>
+                <p class="owner-quote">
+                  "A recipe has no soul. You, as the baker, must bring soul to
+                  the recipe."
+                </p>
+                <p class="owner-text-p">
+                  Welcome to **Bakes Behind**. For over a decade, my goal has
+                  been simple: to create a space where flavor meets art. Baking
+                  is not just about flour and sugar; it is about creating a
+                  sensory experience that brings a smile to your face. We source
+                  the finest vanilla beans from Madagascar, Belgian dark
+                  chocolates, and organic flours because we believe you deserve
+                  nothing less than perfection.
+                </p>
+                <p class="owner-text-p">
+                  Whether you are celebrating a grand wedding or enjoying an
+                  early morning croissant with a warm cup of coffee, we pour our
+                  heart and passion into every single creation to ensure your
+                  complete satisfaction.
+                </p>
+                <div class="owner-signature-block">
+                  <div>
+                    <h5 class="owner-name">Devendra Gupta</h5>
+                    <p class="owner-title">Founder & Master Baker</p>
+                  </div>
+                  <div class="owner-sig-img">
+                    <span class="signature-text">Devendra Gupta</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 18: Awards & Certifications -->
+      <section id="awards" class="awards-section">
+        <div class="container text-center">
+          <span class="section-subtitle">Our Accolades</span>
+          <h2 class="section-title">Awards & Certifications</h2>
+          <p class="section-desc">
+            Our pursuit of culinary perfection has been honored by leading
+            gourmet councils.
+          </p>
+
+          <div
+            class="grid-3 reveal"
+            style="
+              display: grid;
+              grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+              gap: var(--spacing-lg);
+              margin-top: var(--spacing-xl);
+            "
+          >
+            <div
+              class="award-card glass-panel"
+              style="
+                padding: var(--spacing-lg);
+                border-radius: var(--border-radius-md);
+              "
+            >
+              <i
+                data-lucide="award"
+                class="icon-gold"
+                style="
+                  width: 40px;
+                  height: 40px;
+                  margin-bottom: var(--spacing-sm);
+                "
+              ></i>
+              <h4
+                style="
+                  color: var(--color-brown);
+                  margin-bottom: var(--spacing-xs);
+                "
+              >
+                Best Patisserie of Mumbai
+              </h4>
+              <p style="font-size: 0.85rem; color: var(--color-text-light)">
+                Awarded by the Culinary Guild of India in 2024 for outstanding
+                pastry craftsmanship.
+              </p>
+            </div>
+            <div
+              class="award-card glass-panel"
+              style="
+                padding: var(--spacing-lg);
+                border-radius: var(--border-radius-md);
+              "
+            >
+              <i
+                data-lucide="shield-check"
+                class="icon-gold"
+                style="
+                  width: 40px;
+                  height: 40px;
+                  margin-bottom: var(--spacing-sm);
+                "
+              ></i>
+              <h4
+                style="
+                  color: var(--color-brown);
+                  margin-bottom: var(--spacing-xs);
+                "
+              >
+                ISO 22000 Certified
+              </h4>
+              <p style="font-size: 0.85rem; color: var(--color-text-light)">
+                Fully audited for food safety management standards, using raw
+                organic ingredients.
+              </p>
+            </div>
+            <div
+              class="award-card glass-panel"
+              style="
+                padding: var(--spacing-lg);
+                border-radius: var(--border-radius-md);
+              "
+            >
+              <i
+                data-lucide="star"
+                class="icon-gold"
+                style="
+                  width: 40px;
+                  height: 40px;
+                  margin-bottom: var(--spacing-sm);
+                "
+              ></i>
+              <h4
+                style="
+                  color: var(--color-brown);
+                  margin-bottom: var(--spacing-xs);
+                "
+              >
+                Times Food Award Winner
+              </h4>
+              <p style="font-size: 0.85rem; color: var(--color-text-light)">
+                Recognized as the premier Sourdough Bakery and Café lounge on
+                Carter Road.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 19: FAQ Section -->
+      <section
+        id="faq"
+        class="faq-section"
+        style="background-color: var(--color-beige-light)"
+      >
+        <div class="container">
+          <div class="text-center">
+            <span class="section-subtitle">Common Questions</span>
+            <h2 class="section-title">Frequently Asked Questions</h2>
+          </div>
+
+          <div class="faq-grid reveal">
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                How far in advance do I need to book a custom themed cake?
+                <span class="faq-icon"><i data-lucide="plus"></i></span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  For custom themed and complex structures (e.g., wedding cakes,
+                  multi-layered sculpted cakes), we recommend placing the order
+                  at least **3 to 5 days** in advance. Simple gourmet cakes can
+                  be ordered 24 hours prior.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                Do you offer gluten-free, eggless, or vegan alternatives?
+                <span class="faq-icon"><i data-lucide="plus"></i></span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Yes, absolutely! We offer premium eggless versions for almost
+                  all of our cakes. We also have specialized vegan cakes and
+                  gluten-free pastries made with almond and oat flours. Please
+                  mention your requirements in the special instructions of the
+                  Customizer Form.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                Do you deliver, and is there a delivery charge?
+                <span class="faq-icon"><i data-lucide="plus"></i></span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  We deliver within a **15 km radius** of our Bandra West
+                  location. Deliveries within a 5 km radius are free of cost for
+                  orders above ₹1,000. For custom/wedding cakes, we charge a
+                  nominal delivery fee because they are transported in
+                  specialized, cooled vans.
+                </p>
+              </div>
+            </div>
+
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false">
+                Can I change the details of my booking after submitting it?
+                <span class="faq-icon"><i data-lucide="plus"></i></span>
+              </button>
+              <div class="faq-answer">
+                <p>
+                  Yes! Since all our submission forms connect you directly with
+                  our Customer support via WhatsApp, you can simply text us on
+                  the same chat history to update delivery dates, weight, or
+                  table reservations.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 20: Contact Section -->
+      <section id="contact" class="contact-section">
+        <div class="container">
+          <div class="grid-2">
+            <!-- Contact Details and Location Info -->
+            <div class="contact-info-column reveal">
+              <span class="section-subtitle">Say Hello</span>
+              <h2 class="section-title">Visit the Bakery</h2>
+              <p class="about-paragraph">
+                We are located in the heart of Bandra, Mumbai. Drop in to enjoy
+                the fragrance of warm sourdough, pull a fresh espresso, or
+                consult with our cake specialists.
+              </p>
+
+              <div class="opening-status-badge" id="opening-status-badge">
+                <span class="status-indicator"></span>
+                <span class="status-text">Checking hours...</span>
+              </div>
+
+              <div class="contact-details-list">
+                <div class="contact-detail-card">
+                  <i data-lucide="map-pin"></i>
+                  <div>
+                    <h4>Bakes Behind Patisserie</h4>
+                    <p>
+                      7th Avenue, Carter Road, Bandra West, Mumbai, Maharashtra
+                      400050
+                    </p>
+                    <a
+                      href="https://maps.google.com"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="link-inline"
+                    >
+                      Get Driving Directions
+                      <i
+                        data-lucide="external-link"
+                        style="width: 14px; height: 14px"
+                      ></i>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="contact-detail-card">
+                  <i data-lucide="phone-call"></i>
+                  <div>
+                    <h4>Call & General Enquiries</h4>
+                    <p>
+                      <a href="tel:+919876543210" class="tel-link"
+                        >+91 98765 43210</a
+                      >
+                    </p>
+                    <p>
+                      <a href="mailto:hello@bakesbehind.com" class="tel-link"
+                        >hello@bakesbehind.com</a
+                      >
+                    </p>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Instant CTA Quick Buttons -->
+              <div
+                class="contact-cta-flex"
+                style="margin-top: var(--spacing-sm)"
+              >
+                <a href="tel:+919876543210" class="btn btn-primary ripple">
+                  <i data-lucide="phone"></i> Call Now
+                </a>
+                <a
+                  href="https://wa.me/919876543210"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="btn btn-outline ripple"
+                >
+                  <i data-lucide="message-square"></i> WhatsApp Chat
+                </a>
+              </div>
+            </div>
+
+            <!-- Contact Feedback Form -->
+            <div class="contact-form-column glass-panel reveal">
+              <h4>Send an Instant Message</h4>
+              <p
+                style="
+                  color: var(--color-gold);
+                  margin-bottom: 1.5rem;
+                  font-size: 0.9rem;
+                "
+              >
+                Have feedback, bulk catering requests, or press inquiries? Write
+                to us.
+              </p>
+
+              <form id="form-contact-us">
+                <div class="form-group">
+                  <label for="contact-name">Your Full Name *</label>
+                  <input
+                    type="text"
+                    id="contact-name"
+                    placeholder="Enter your name"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-email">Email Address *</label>
+                  <input
+                    type="email"
+                    id="contact-email"
+                    placeholder="Enter email address"
+                    required
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-subject">Subject</label>
+                  <select id="contact-subject">
+                    <option value="feedback">General Feedback</option>
+                    <option value="catering">Bulk Corporate Catering</option>
+                    <option value="career">Work/Jobs at Bakes Behind</option>
+                    <option value="other">Other Inquiry</option>
+                  </select>
+                </div>
+
+                <div class="form-group">
+                  <label for="contact-msg">Message *</label>
+                  <textarea
+                    id="contact-msg"
+                    rows="4"
+                    placeholder="How can we help you?"
+                    required
+                  ></textarea>
+                </div>
+
+                <button type="submit" class="btn btn-primary btn-block ripple">
+                  <i data-lucide="send"></i> Submit Message
+                </button>
+              </form>
+              <div id="contact-form-success" class="form-success-alert">
+                <i data-lucide="check-circle"></i>
+                <span
+                  >Thank you! Your message was submitted successfully. We will
+                  email you back within 24 hours.</span
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 21: Google Maps Section -->
+      <section id="map-section" style="padding: 0; line-height: 0">
+        <div
+          class="maps-embed-wrapper reveal"
+          style="margin-top: 0; border-radius: 0"
+        >
+          <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3771.203714273573!2d72.8252278!3d19.0600000!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3be7c91350a49807%3A0xe543e33f382a3ee0!2sCarter%20Rd%2C%20Bandra%20West%2C%20Mumbai%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1782646456000!5m2!1sen!2sin"
+            width="100%"
+            height="400"
+            style="border: 0"
+            allowfullscreen=""
+            loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"
+            title="Google Maps Location - Bakes Behind"
+          >
+          </iframe>
+        </div>
+      </section>
+
+      <!-- Section 22: Newsletter Section -->
+      <section
+        id="newsletter-section"
+        class="cta-banner-section"
+        style="
+          background-image:
+            linear-gradient(rgba(20, 13, 10, 0.8), rgba(20, 13, 10, 0.85)),
+            url(&quot;https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=1200&q=80&quot;);
+        "
+      >
+        <div class="container text-center reveal">
+          <span class="cta-subtitle">Join the Club</span>
+          <h2 class="cta-title">Receive Recipe Insights & Special Deals</h2>
+          <p
+            class="cta-desc"
+            style="max-width: 600px; margin: 0 auto var(--spacing-lg) auto"
+          >
+            Subscribe to receive weekend menu specials, chef baking classes, and
+            10% discount codes for custom cake designs.
+          </p>
+
+          <form
+            id="form-newsletter"
+            class="newsletter-form"
+            style="max-width: 500px; margin: 0 auto"
+          >
+            <input
+              type="email"
+              id="news-email"
+              placeholder="Your Email Address"
+              required
+              aria-label="Newsletter Email"
+            />
+            <button
+              type="submit"
+              class="btn btn-primary ripple"
+              aria-label="Subscribe"
+            >
+              <i data-lucide="arrow-right"></i>
+            </button>
+          </form>
+          <div
+            id="newsletter-success"
+            class="newsletter-success"
+            style="margin-top: var(--spacing-sm); color: var(--color-gold)"
+          >
+            <i data-lucide="sparkles"></i> Subscribed! Welcome to the Bakes
+            Behind family.
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 23: Instagram Feed Section -->
+      <section id="insta-feed" class="insta-section">
+        <div class="container text-center">
+          <i
+            data-lucide="instagram"
+            class="icon-gold text-lg"
+            style="font-size: 2.5rem; margin-bottom: 0.5rem"
+          ></i>
+          <span class="section-subtitle">Follow Our Journey</span>
+          <h2 class="section-title">Join Us on Instagram</h2>
+          <a
+            href="https://www.instagram.com/bakesbehind"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="insta-handle"
+            >@BakesBehind</a
+          >
+
+          <div class="insta-grid reveal">
+            <div class="insta-card">
+              <img
+                src="assets/images/about-us.png"
+                alt="Instagram post cake decoration"
+                loading="lazy"
+              />
+              <div class="insta-hover-overlay">
+                <i data-lucide="heart"></i><span>1,240</span>
+                <i data-lucide="message-circle" style="margin-left: 1rem"></i
+                ><span>89</span>
+              </div>
+            </div>
+            <div class="insta-card">
+              <img
+                src="assets/images/croissant.png"
+                alt="Instagram post flaky croissants"
+                loading="lazy"
+              />
+              <div class="insta-hover-overlay">
+                <i data-lucide="heart"></i><span>980</span>
+                <i data-lucide="message-circle" style="margin-left: 1rem"></i
+                ><span>42</span>
+              </div>
+            </div>
+            <div class="insta-card">
+              <img
+                src="assets/images/cake.png"
+                alt="Instagram post wedding cake details"
+                loading="lazy"
+              />
+              <div class="insta-hover-overlay">
+                <i data-lucide="heart"></i><span>2,410</span>
+                <i data-lucide="message-circle" style="margin-left: 1rem"></i
+                ><span>150</span>
+              </div>
+            </div>
+            <div class="insta-card">
+              <img
+                src="assets/images/coffee.png"
+                alt="Instagram post warm latte cup"
+                loading="lazy"
+              />
+              <div class="insta-hover-overlay">
+                <i data-lucide="heart"></i><span>870</span>
+                <i data-lucide="message-circle" style="margin-left: 1rem"></i
+                ><span>31</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 24: Business Hours Section -->
+      <section
+        id="business-hours"
+        class="business-hours-section"
+        style="background-color: var(--color-beige-light)"
+      >
+        <div class="container text-center">
+          <span class="section-subtitle">Baking Schedule</span>
+          <h2 class="section-title">Our Business Hours</h2>
+          <p class="section-desc">
+            Drop by early to get hot loaves straight out of the ovens.
+          </p>
+
+          <div
+            class="glass-panel reveal"
+            style="
+              max-width: 500px;
+              margin: var(--spacing-xl) auto 0 auto;
+              padding: var(--spacing-lg);
+              border-radius: var(--border-radius-md);
+            "
+          >
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                border-bottom: 1px solid var(--color-beige);
+                padding: var(--spacing-xs) 0;
+              "
+            >
+              <strong>Monday - Friday:</strong>
+              <span>8:00 AM - 10:00 PM</span>
+            </div>
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                border-bottom: 1px solid var(--color-beige);
+                padding: var(--spacing-xs) 0;
+              "
+            >
+              <strong>Saturday - Sunday:</strong>
+              <span>8:00 AM - 10:00 PM</span>
+            </div>
+            <div
+              style="
+                display: flex;
+                justify-content: space-between;
+                padding: var(--spacing-xs) 0;
+                color: var(--color-gold);
+              "
+            >
+              <strong>Custom consultations:</strong>
+              <span>10:00 AM - 8:00 PM</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section 25: Delivery Information -->
+      <section id="delivery-info" class="delivery-info-section">
+        <div class="container grid-2 align-center">
+          <div class="delivery-image reveal">
+            <img
+              src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=600&q=80"
+              alt="Specialty Delivery Care Box"
+              style="
+                border-radius: var(--border-radius-lg);
+                box-shadow: var(--shadow-lg);
+              "
+              loading="lazy"
+            />
+          </div>
+          <div class="delivery-text reveal">
+            <span class="section-subtitle">Secure Transit</span>
+            <h2 class="section-title">Delivery Guidelines</h2>
+            <p class="about-paragraph">
+              We care about your cake arriving in pristine display condition.
+              Delicate multi-tiered celebration and wedding cakes are
+              transported in temperature-controlled cooled logistics vans within
+              a 15 km radius of Carter Road, Bandra.
+            </p>
+            <div class="why-us-list" style="margin-top: var(--spacing-sm)">
+              <div class="why-us-list-item">
+                <div class="why-us-list-icon"><i data-lucide="map"></i></div>
+                <div>
+                  <h4>Bandra & Suburbs (Free Delivery)</h4>
+                  <p>
+                    Deliveries within a 5 km radius are free of cost for order
+                    values above ₹1,000.
+                  </p>
+                </div>
+              </div>
+              <div class="why-us-list-item">
+                <div class="why-us-list-icon">
+                  <i data-lucide="package-check"></i>
+                </div>
+                <div>
+                  <h4>Custom Care Tips</h4>
+                  <p>
+                    Custom cakes should be stored in refrigeration until 45
+                    minutes prior to cake-cutting.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Section 26: Footer -->
+    <footer class="footer-section">
+      <div class="container">
+        <div class="footer-grid">
+          <!-- About Column -->
+          <div class="footer-column">
+            <h3 class="footer-logo">Bakes Behind</h3>
+            <p class="footer-text">
+              A premium boulangerie, café, and wedding cake atelier in Bandra,
+              Mumbai. Crafting sweet and savory milestones since 2011.
+            </p>
+            <div class="footer-social-icons">
+              <a
+                href="https://www.facebook.com/bakesbehind"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                ><i data-lucide="facebook"></i
+              ></a>
+              <a
+                href="https://www.instagram.com/bakesbehind"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                ><i data-lucide="instagram"></i
+              ></a>
+              <a
+                href="https://twitter.com/bakesbehind"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Twitter"
+                ><i data-lucide="twitter"></i
+              ></a>
+              <a
+                href="https://pinterest.com/bakesbehind"
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Pinterest"
+                ><i data-lucide="pinterest"></i
+              ></a>
+            </div>
+          </div>
+
+          <!-- Quick Links Column -->
+          <div class="footer-column">
+            <h4>Navigation</h4>
+            <ul class="footer-links">
+              <li><a href="#home">Home</a></li>
+              <li><a href="#about">Our Story</a></li>
+              <li><a href="#menu">Our Menu</a></li>
+              <li><a href="#gallery">Artisanal Gallery</a></li>
+              <li><a href="#reviews">Testimonials</a></li>
+              <li><a href="#contact">Contact Us</a></li>
+            </ul>
+          </div>
+
+          <!-- Order Links Column -->
+          <div class="footer-column">
+            <h4>Our Services</h4>
+            <ul class="footer-links">
+              <li><a href="#booking-section">Custom Cake Designer</a></li>
+              <li><a href="#booking-section">Table Reservation</a></li>
+              <li><a href="#booking-section">Event Catering</a></li>
+              <li><a href="#menu">Gourmet Sandwiches</a></li>
+              <li><a href="#menu">Artisanal Coffee</a></li>
+            </ul>
+          </div>
+
+          <!-- Services Column -->
+          <div class="footer-column">
+            <h4>Contact Details</h4>
+            <p class="footer-text" style="margin-bottom: 0.5rem">
+              7th Avenue, Carter Road, Bandra West, Mumbai, 400050
+            </p>
+            <p class="footer-text" style="margin-bottom: 0.5rem">
+              <strong>Call:</strong> +91 98765 43210
+            </p>
+            <p class="footer-text">
+              <strong>Email:</strong> hello@bakesbehind.com
+            </p>
+          </div>
+        </div>
+
+        <div class="footer-divider"></div>
+
+        <!-- Copyright Area -->
+        <div class="footer-bottom-flex">
+          <p class="copyright-text">
+            &copy; 2026 Bakes Behind. All Rights Reserved. Crafted with passion.
+          </p>
+          <div class="footer-bottom-links">
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms & Conditions</a>
+            <a href="#">Licensing</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Scroll-to-Top Button -->
+    <button
+      id="scroll-to-top"
+      class="scroll-to-top ripple"
+      aria-label="Scroll to Top"
+    >
+      <i data-lucide="chevron-up"></i>
+    </button>
+
+    <!-- Floating WhatsApp Action Button -->
+    <a
+      href="https://wa.me/919876543210?text=Hello%20Bakes%20Behind!%20I%20would%20like%20to%20place%20an%20order."
+      class="whatsapp-float reveal-flex"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Contact Bakes Behind on WhatsApp"
+    >
+      <span class="whatsapp-tooltip">Enquire Now!</span>
+      <img
+        src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+        alt="WhatsApp Icon"
+        class="whatsapp-icon-img"
+      />
+    </a>
+
+    <!-- Script File Injection -->
+    <script src="script.js"></script>
+  </body>
+</html>
